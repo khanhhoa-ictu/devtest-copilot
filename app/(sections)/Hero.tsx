@@ -42,7 +42,6 @@ function Hero() {
               <div className="h-3 w-3 rounded-full bg-green-500" />
             </div>
 
-            {/* Code */}
             <pre className="p-6 text-sm text-white/80">
               {`const data = await fetch("/api/user")
 
