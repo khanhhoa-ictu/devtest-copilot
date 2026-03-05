@@ -3,7 +3,7 @@ import React from 'react'
 
 function FAQSection() {
   return (
-    <section className="py-32 px-6">
+    <section className="py-32 px-6" id='faq'>
       <div className="mx-auto max-w-3xl">
 
         <h2 className="text-center text-4xl font-bold text-white">

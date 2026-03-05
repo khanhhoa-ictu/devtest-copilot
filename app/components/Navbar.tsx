@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { cn } from "@/lib/utils";
+import Logo from "./images/Logo";
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -28,7 +29,7 @@ export function Navbar() {
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6 lg:px-8">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2 font-semibold">
-          <div className="h-6 w-6 rounded bg-linear-to-tr from-indigo-500 to-purple-600" />
+          <Logo/>
           <span className="text-white">CodePilot</span>
         </Link>
 
@@ -43,8 +44,8 @@ export function Navbar() {
           <Link href="#pricing" className="hover:text-white transition">
             Pricing
           </Link>
-          <Link href="#docs" className="hover:text-white transition">
-            Docs
+          <Link href="#faq" className="hover:text-white transition">
+            FAQ
           </Link>
         </nav>
 

@@ -3,7 +3,7 @@ import PricingCard from '../components/PricingCard'
 
 function PricingSection() {
   return (
-    <section className="py-32 px-6">
+    <section className="py-32 px-6" id='pricing'>
       <div className="mx-auto max-w-6xl">
 
         <h2 className="text-center text-4xl font-bold text-white">

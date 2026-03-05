@@ -1,10 +1,14 @@
 import React from "react";
+import TypingDemo from "../components/TypingDemo";
 
 function Hero() {
   return (
     <section className="relative overflow-hidden bg-[#0B0F19] pt-32 pb-24">
       {/* Background Glow */}
-      <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_center,rgba(99,102,241,0.2),transparent_70%)]" />
+      <div className="absolute inset-0 ">
+        <div className="absolute top-0 left-1/2 h-125 w-125 -translate-x-1/2 rounded-full bg-purple-500/30 blur-[120px]" />
+        <div className="absolute bottom-0 right-1/3 h-100 w-100 rounded-full bg-blue-500/30 blur-[120px]" />
+      </div>
 
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-16 px-6 lg:grid-cols-2 lg:px-8">
         {/* Left Content */}
@@ -16,11 +20,9 @@ function Hero() {
             </span>
           </h1>
 
-          <p className="mt-6 text-lg text-white/70 max-w-xl">
-            CodePilot understands your entire codebase, refactors messy logic,
-            and fixes bugs instantly — so you can focus on building features.
-          </p>
-
+          <div className="max-w-xl mx-auto mt-6">
+            <TypingDemo />
+          </div>
           <div className="mt-8 flex items-center gap-4">
             <button className="rounded-lg bg-linear-to-r from-indigo-500 to-purple-600 px-6 py-3 text-sm font-medium text-white shadow-lg shadow-indigo-500/30 transition hover:opacity-90">
               Get Started

@@ -13,7 +13,7 @@ import Footer from "./(sections)/Footer";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-black">
+    <div className="min-h-screen bg-black scroll-smooth">
       <Hero />
       <TrustedBy />
       <Features />
